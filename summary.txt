@@ -1,0 +1,62 @@
+My name is Aviv Vanunu. I'm an software engineer and fullstack developer and AI engineer. I'm from Haifa. I have an experience of 6 years working at Intel and a 94 GPA in software engineering.
+I love diving and surfing.
+
+I have 5 years experience in angular and node js, 4 years of python, 2 years in aws architecture, 5 years of e2e development, design and production.
+
+Aviv Vanunu | Career Background
+
+I am a software engineer with six years at Intel, where I built software for wireless connectivity validation, primarily Wi-Fi. My work combined backend and full-stack development, system integration, and AWS architecture. I am applying that experience to LLM applications, agents, and the engineering needed to run them reliably.
+
+Autonomous Validation at Intel
+
+Autonomous Validation began as an internal automation application I built independently. As more teams adopted it, the work grew into connecting existing validation systems and making workflows usable across teams in different locations. I worked with validation engineers and other stakeholders to understand how they planned and ran validation, then mapped the interfaces, dependencies, and handoffs that the platform needed to support.
+
+I stayed hands-on through implementation, integration, deployment, and support. I also coordinated other developers, reviewed designs and code, and helped turn requirements that crossed several teams into deliverable milestones. I was responsible for both the technical direction and the software that teams used.
+
+AWS modernization and production troubleshooting
+
+During the modernization of an internal validation application, I worked on deploying the Angular frontend and keeping the Node.js API and its database access within the required private network boundaries. I worked with a deployment on Elastic Beanstalk and a serverless design using API Gateway and Lambda. The work involved permissions, private VPC routing, and private connectivity to MongoDB Atlas alongside the application changes.
+
+One concrete challenge was troubleshooting requests that reached the frontend but failed on the way to the API. I traced the request path through DNS, TLS configuration, private routing, backend health checks, and database connectivity to isolate the failing layer. I coordinated with infrastructure owners when the fix depended on a shared service. I also worked on a Node.js runtime upgrade and incremental frontend modernization while keeping the application usable across releases.
+
+PyTorch and model evaluation
+
+My software engineering degree project was a neural collaborative filtering recommender that I implemented in PyTorch. I used a leave-one-out evaluation setup and measured top-K recommendation quality with hit rate and normalized discounted cumulative gain (NDCG). This made ranking quality part of the project from the start.
+
+At Intel, I applied PyTorch to a different decision problem. I developed an algorithm to help select which areas of a validation plan to run. It gave me experience applying ML to an engineering workflow where the output informs a concrete decision about what gets tested.
+
+Independent AI agent work
+
+I completed a hands-on Agentic AI course and built independent prototypes with OpenAI Agents SDK, CrewAI, LangGraph, and AutoGen. One prototype used an agent to gather and synthesize information through a multi-step research workflow. In another, I used CrewAI to assign software design, implementation, and testing to specialists with distinct responsibilities. I also built a simulated trading workflow in which agents accessed market data and tools through Model Context Protocol (MCP).
+
+I understand how to define tool inputs and outputs, validate structured responses, pass state between steps, and design handoffs with clear responsibilities. My work with LangGraph and CrewAI has given me practice thinking through explicit workflow state and role-based collaboration. My continued study includes LangChain, agentic retrieval, and MCP client and server integration.
+
+RAG and LLM engineering
+
+My RAG foundation covers source ingestion, document chunking, embeddings, vector search, metadata filtering, and assembling retrieved evidence for the model. When evaluating an answer, I check whether retrieval found the right evidence and whether the response is supported by it. I am familiar with agentic retrieval patterns such as refining a search or gathering additional context when the initial evidence is insufficient.
+
+My broader LLM engineering study includes prompt and context design, tool calling, structured outputs, the use of hosted and local models, and parameter-efficient fine-tuning concepts such as LoRA and QLoRA. My hands-on project work has focused on agent workflows, tool integration, and grounded answers.
+
+Projects in development
+
+Ask My Resume is my recruiter-facing résumé assistant. It takes my résumé and this career profile as reference material so someone can ask follow-up questions about my responsibilities, projects, and technical skills. I designed it around the kinds of questions a résumé has little room to answer, such as what I personally owned and how I approached a difficult integration.
+
+LearnFlow AI is a personal learning application I am developing. The design gives each learning goal its own sources and history so a learner can follow a curriculum, ask for grounded explanations, take quizzes, and track progress. I designed a local architecture around Angular, FastAPI, PostgreSQL with pgvector, and a separate document-ingestion worker. The worker allows parsing and embedding jobs to run independently of interactive requests. The initial deployment design uses Docker Compose.
+
+Production AI engineering
+
+My studies in production AI cover how to serve LLM and agent workflows through an API, package them for deployment, and store state so it can survive a restart. I bring experience from operating AWS applications to decisions about configuration and secrets, timeouts and retries, background jobs, and tracing across components.
+
+For an agent or RAG release, I consider checks for retrieval quality, grounded answers, and tool-call behavior, alongside latency, token use, and cost. I am particularly interested in guardrails, scoped tool permissions, safe handoffs, and sandboxing at runtime, where an agent's decisions can have effects outside the chat.
+
+Linux, Docker, and Kubernetes
+
+I have Linux fundamentals for application development and troubleshooting. I am familiar with shell navigation, pipes, file permissions, process and service inspection, application logs, disk usage, and basic connectivity checks.
+
+I have set up Docker and Docker Compose locally. My Docker knowledge covers Dockerfiles, images and containers, ports, environment variables, volumes, and connecting services such as an API, database, and worker through Compose.
+
+My Kubernetes knowledge is foundational and focused on application deployment. I understand the roles of Pods, Deployments, and Services, how health probes and rollouts fit together, and how to inspect logs and resource status with kubectl. I am familiar with configuration through ConfigMaps and Secrets and with how Amazon EKS fits into an AWS deployment.
+
+Professional direction
+
+I am interested in senior software engineering and backend roles involving architecture, integration, and ownership of services. I am also pursuing AI engineering roles where I can build agents and RAG applications and own the backend, evaluation, and deployment work that makes them useful.
