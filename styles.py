@@ -33,7 +33,7 @@ PROFILE = {
     ],
     "skills": [
         "TypeScript", "Angular", "Node.js", "Python", "C#", "MongoDB", "AWS", "Docker", "Kubernetes",
-        "PyTorch", "OpenAI Agents SDK", "LangGraph", "CrewAI", "MCP", "RAG", 
+        "OpenAI Agents SDK", "LangGraph", "CrewAI", "MCP", "RAG", 
     ],
     "links": [
         {"label": "LinkedIn", "href": "https://www.linkedin.com/in/aviv-vanunu"},
