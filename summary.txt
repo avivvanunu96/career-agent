@@ -19,11 +19,7 @@ During the modernization of an internal validation application, I worked on depl
 
 One concrete challenge was troubleshooting requests that reached the frontend but failed on the way to the API. I traced the request path through DNS, TLS configuration, private routing, backend health checks, and database connectivity to isolate the failing layer. I coordinated with infrastructure owners when the fix depended on a shared service. I also worked on a Node.js runtime upgrade and incremental frontend modernization while keeping the application usable across releases.
 
-PyTorch and model evaluation
-
 My software engineering degree project was a neural collaborative filtering recommender that I implemented in PyTorch. I used a leave-one-out evaluation setup and measured top-K recommendation quality with hit rate and normalized discounted cumulative gain (NDCG). This made ranking quality part of the project from the start.
-
-At Intel, I applied PyTorch to a different decision problem. I developed an algorithm to help select which areas of a validation plan to run. It gave me experience applying ML to an engineering workflow where the output informs a concrete decision about what gets tested.
 
 Independent AI agent work
 
